@@ -3,8 +3,7 @@
 **BS Artificial Intelligence (5th Semester) @ FUUAST Islamabad**  
 **AWS Student Builder Group Lead** · Building with **Python, Machine Learning, LLMs & Cloud**
 
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/mzeeshan0709/)
-[[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/mzeeshan0709)
+
 
 ---
 
